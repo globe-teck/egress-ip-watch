@@ -1,0 +1,16 @@
+{
+  "proxy": "http://localhost:8080",
+  "check_url": "https://ip.example.com/",
+  "allowlist": [
+    "203.0.113.10",
+    "198.51.100.0/29",
+    "2001:db8::/48"
+  ],
+  "data_dir": "egress-data",
+  "interval_seconds": 150,
+  "timeout_seconds": 10,
+  "threshold": 3,
+  "cooldown_seconds": 1800,
+  "max_alerts_per_day": 3,
+  "timezone": "UTC"
+}
